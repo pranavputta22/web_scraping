@@ -1,0 +1,122 @@
+[
+  {
+    "title": "DASHBOARD",
+    "company": null,
+    "location": null,
+    "posting_url": "https://careers.lamresearch.com/careers/dashboard",
+    "source_url": "https://careers.lamresearch.com/careers",
+    "method": "dynamic_playwright_bs4"
+  },
+  {
+    "title": "CURRENT EMPLOYEE",
+    "company": null,
+    "location": null,
+    "posting_url": "https://app.eightfold.ai/careerhub/explore/jobs",
+    "source_url": "https://careers.lamresearch.com/careers",
+    "method": "dynamic_playwright_bs4"
+  },
+  {
+    "title": "JOIN TALENT NETWORK",
+    "company": null,
+    "location": null,
+    "posting_url": "https://careers.lamresearch.com/careers/join?domain=lamresearch.com",
+    "source_url": "https://careers.lamresearch.com/careers",
+    "method": "dynamic_playwright_bs4"
+  },
+  {
+    "title": "Sr. Mgr, Foreign TradeUS-CA-Livermore (1028)Posted 2 hours ago",
+    "company": null,
+    "location": null,
+    "posting_url": "https://careers.lamresearch.com/careers/job/1099551718007",
+    "source_url": "https://careers.lamresearch.com/careers",
+    "method": "dynamic_playwright_bs4"
+  },
+  {
+    "title": "Process Engineering Intern - Summer 2026US-CA-Fremont (1003)Posted 5 hours ago",
+    "company": null,
+    "location": null,
+    "posting_url": "https://careers.lamresearch.com/careers/job/1099550943215",
+    "source_url": "https://careers.lamresearch.com/careers",
+    "method": "dynamic_playwright_bs4"
+  },
+  {
+    "title": "Field Service Engineer 2 1US-AZ-Chandler (1002)Posted 5 hours ago",
+    "company": null,
+    "location": null,
+    "posting_url": "https://careers.lamresearch.com/careers/job/1099551972771",
+    "source_url": "https://careers.lamresearch.com/careers",
+    "method": "dynamic_playwright_bs4"
+  },
+  {
+    "title": "Business Systems Analyst 3IN-Bangalore (3811)Posted 8 hours ago",
+    "company": null,
+    "location": null,
+    "posting_url": "https://careers.lamresearch.com/careers/job/1099551157537",
+    "source_url": "https://careers.lamresearch.com/careers",
+    "method": "dynamic_playwright_bs4"
+  },
+  {
+    "title": "Supply Chain Business Mgr 4IN-Bangalore (3811)Posted 13 hours ago",
+    "company": null,
+    "location": null,
+    "posting_url": "https://careers.lamresearch.com/careers/job/1099542550402",
+    "source_url": "https://careers.lamresearch.com/careers",
+    "method": "dynamic_playwright_bs4"
+  },
+  {
+    "title": "Electrical Engineering Intern - Summer 2026US-CA-Fremont (1003)Posted a day ago",
+    "company": null,
+    "location": null,
+    "posting_url": "https://careers.lamresearch.com/careers/job/1099551706218",
+    "source_url": "https://careers.lamresearch.com/careers",
+    "method": "dynamic_playwright_bs4"
+  },
+  {
+    "title": "Laboratory Service Engineer 2US-CA-Fremont (1003)Posted a day ago",
+    "company": null,
+    "location": null,
+    "posting_url": "https://careers.lamresearch.com/careers/job/1099551650356",
+    "source_url": "https://careers.lamresearch.com/careers",
+    "method": "dynamic_playwright_bs4"
+  },
+  {
+    "title": "Laboratory Service Engineer 2US-CA-Fremont (1003)Posted a day ago",
+    "company": null,
+    "location": null,
+    "posting_url": "https://careers.lamresearch.com/careers/job/1099551650138",
+    "source_url": "https://careers.lamresearch.com/careers",
+    "method": "dynamic_playwright_bs4"
+  },
+  {
+    "title": "Technical Instructor 4US-AZ-Phoenix (1039)Posted a day ago",
+    "company": null,
+    "location": null,
+    "posting_url": "https://careers.lamresearch.com/careers/job/1099551810884",
+    "source_url": "https://careers.lamresearch.com/careers",
+    "method": "dynamic_playwright_bs4"
+  },
+  {
+    "title": "Process Engineer 2US-OR-Tualatin (1034)Posted a day ago",
+    "company": null,
+    "location": null,
+    "posting_url": "https://careers.lamresearch.com/careers/job/1099550956314",
+    "source_url": "https://careers.lamresearch.com/careers",
+    "method": "dynamic_playwright_bs4"
+  },
+  {
+    "title": "Apply now",
+    "company": null,
+    "location": null,
+    "posting_url": "https://careers.lamresearch.com/careers/apply?pid=1099551718007",
+    "source_url": "https://careers.lamresearch.com/careers",
+    "method": "dynamic_playwright_bs4"
+  },
+  {
+    "title": "Foreign Trade Analyst 3KR-Osan-04 (3815)Posted a month ago",
+    "company": null,
+    "location": null,
+    "posting_url": "https://careers.lamresearch.com/careers/job/1099551189606",
+    "source_url": "https://careers.lamresearch.com/careers",
+    "method": "dynamic_playwright_bs4"
+  }
+]
