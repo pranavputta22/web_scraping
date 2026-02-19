@@ -8,20 +8,12 @@ def clean_text(s: str) -> str:
     return re.sub(r"\s+", " ", s or "").strip()
 
 def fetch_html(url: str, timeout: int = 10) -> str:
-    headers = {
-        "User-Agent": "Mozilla/5.0 (compatible; InternshipScraper/1.0; +class-project)"
-    }
+    headers = {"User-Agent": "Mozilla/5.0 (compatible; InternshipScraper/1.0; +class-project)"}
     r = requests.get(url, headers=headers, timeout=timeout)
     r.raise_for_status()
     return r.text
 
 def extract_links_generic(soup: BeautifulSoup, base_url: str, limit: int):
-    """
-    Generic “best effort” extraction for evidence:
-    - collects <a> tags that look like job links
-    - grabs text as title; URL as posting_url
-    This is not perfect, but it produces real, demonstrable output on many sites.
-    """
     results = []
     seen = set()
 

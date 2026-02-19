@@ -1,6 +1,8 @@
 import argparse, json, time
 from bs4 import BeautifulSoup
 from playwright.sync_api import sync_playwright
+from urllib.parse import urljoin
+import re
 
 def get_rendered_html(url: str, wait_ms: int = 2000) -> str:
     with sync_playwright() as p:
@@ -13,8 +15,6 @@ def get_rendered_html(url: str, wait_ms: int = 2000) -> str:
         return html
 
 def extract_links_generic(soup: BeautifulSoup, base_url: str, limit: int):
-    from urllib.parse import urljoin
-    import re
 
     def clean_text(s: str) -> str:
         return re.sub(r"\s+", " ", s or "").strip()
